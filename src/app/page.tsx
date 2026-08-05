@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { ExperienceSection } from "@/components/sections/ExperienceSection";
 import { EducationSection } from "@/components/sections/EducationSection";
 import { ProjectsSection } from "@/components/sections/ProjectsSection";
