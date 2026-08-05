@@ -21,7 +21,7 @@ export default function Home() {
             <div className="flex-shrink-0">
               <div className="profile-ring h-32 w-32 overflow-hidden rounded-xl bg-muted sm:h-40 sm:w-40 transition-transform duration-500 hover:scale-105">
                 <Image
-                  src="/idpic.png"
+                  src="/id-picture.png"
                   alt={about.name}
                   width={160}
                   height={160}
