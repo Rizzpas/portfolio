@@ -21,7 +21,7 @@ export default function EducationPage() {
               Education
             </h1>
             <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-              My academic background and the foundations that shape my skills in Information Systems, Frontend Development, and UI/UX Design.
+              My academic background in Information Systems and Senior High School (ABM), building the foundations behind my IT Support and UI/UX Design work.
             </p>
             {/* Stats row */}
             <div className="mt-4 flex flex-wrap gap-2">

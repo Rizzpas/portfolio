@@ -31,6 +31,12 @@ export function EducationDetailSection() {
                   </h3>
                   <div className="mt-1 flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
                     <span className="font-medium">{edu.institution}</span>
+                    {edu.location && (
+                      <>
+                        <span className="text-border">·</span>
+                        <span className="text-xs">{edu.location}</span>
+                      </>
+                    )}
                     {edu.gpa && (
                       <>
                         <span className="text-border">·</span>

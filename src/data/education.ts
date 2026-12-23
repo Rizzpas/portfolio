@@ -2,27 +2,29 @@ import { Education } from "@/types";
 
 export const education: Education[] = [
   {
-    degree: "Bachelor of Science in Information Systems (BSIS)",
-    institution: "Kolehiyo ng Lungsod ng Dasmariñas (KLD)",
-    period: "2023 — Present",
+    degree: "Bachelor of Science in Information Systems",
+    institution: "Kolehiyo ng Lungsod ng Dasmariñas",
+    location: "Dasmariñas, Cavite",
+    period: "2023 — June 2027 (Expected Graduation)",
     description:
-      "The Information System program focuses on Data Analytics and is an interdisciplinary field that combines computer science, statistics, mathematics, and business to analyze and interpret complex data.",
+      "Pursuing a Bachelor of Science in Information Systems with hands-on work across IT systems, web-based application development, and user-centric UI/UX design.",
     highlights: [
-      "UI/UX Design is one of my favorite subjects — combining creativity with problem-solving to create better user experiences",
-      "Developing a Web-Based Management Information System for the Rural Health Unit of Silang, Cavite as my Capstone project",
-      "Continuously improving skills in Data Analytics as part of the IS program focus",
-      "Commissioned to build a live website for an engineering company based in New Zealand",
+      "4th-year BSIS student preparing for an IT Support internship and help desk fundamentals",
+      "Designed and developed the frontend interface for the RHU Silang Management Information System",
+      "Designed, developed, and deployed a live marketing website for Lieron Engineering in Auckland, New Zealand",
+      "Building practical foundations in IT systems, troubleshooting, preventive maintenance, and UI/UX design",
     ],
   },
   {
-    degree: "Accountancy, Business, and Management (ABM) Strand",
-    institution: "Technological Innovative School of Excellence",
+    degree: "Senior High School Diploma – ABM Strand",
+    institution: "Tropical Innovative School of Excellence",
+    location: "Tagaytay City, Cavite",
     period: "2021 — 2023",
     description:
-      "Completed the ABM strand in Senior High School, building a foundation in business and management principles that complements my current studies in Information Systems.",
+      "Completed the Accountancy, Business, and Management (ABM) strand, building strong foundations in communication, business operations, and customer-oriented service.",
     highlights: [
-      "Gained foundational knowledge in accounting, business operations, and management",
-      "Developed analytical and critical thinking skills applicable to information systems",
+      "Completed Work Immersion as a Customer Service Trainee at Pizza Hut SM City Dasmariñas",
+      "Built foundational skills in business operations, organization, and analytical problem-solving",
     ],
   },
 ];

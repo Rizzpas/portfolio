@@ -17,6 +17,7 @@ export interface SocialLink {
 export interface Experience {
   role: string;
   company: string;
+  location?: string;
   period: string;
   description: string;
   skills: string[];
@@ -27,6 +28,7 @@ export interface Experience {
 export interface Education {
   degree: string;
   institution: string;
+  location?: string;
   period: string;
   description: string;
   highlights?: string[];
@@ -35,6 +37,7 @@ export interface Education {
 
 export interface Project {
   title: string;
+  year?: string;
   description: string;
   tech: string[];
   link: string;

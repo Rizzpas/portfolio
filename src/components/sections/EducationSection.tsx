@@ -32,6 +32,7 @@ export function EducationSection() {
                 </h3>
                 <div className="text-xs text-muted-foreground">
                   {edu.institution}
+                  {edu.location ? ` · ${edu.location}` : ""}
                 </div>
               </div>
               <div className="text-[11px] font-medium text-muted-foreground/70">

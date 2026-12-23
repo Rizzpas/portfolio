@@ -34,17 +34,24 @@ export function ProjectsDetailSection() {
                 <h3 className="text-base font-bold text-foreground">
                   {project.title}
                 </h3>
-                {project.status && (
-                  <span className={`mt-1 inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[11px] font-semibold ${getStatusClass(project.status)}`}>
-                    {project.status === "Live" && (
-                      <span className="h-1.5 w-1.5 rounded-full bg-green-500" />
-                    )}
-                    {project.status === "In Development" && (
-                      <span className="h-1.5 w-1.5 rounded-full bg-blue-500" />
-                    )}
-                    {project.status}
-                  </span>
-                )}
+                <div className="mt-1 flex flex-wrap items-center gap-2">
+                  {project.status && (
+                    <span className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[11px] font-semibold ${getStatusClass(project.status)}`}>
+                      {project.status === "Live" && (
+                        <span className="h-1.5 w-1.5 rounded-full bg-green-500" />
+                      )}
+                      {project.status === "In Development" && (
+                        <span className="h-1.5 w-1.5 rounded-full bg-blue-500" />
+                      )}
+                      {project.status}
+                    </span>
+                  )}
+                  {project.year && (
+                    <span className="text-xs font-medium text-muted-foreground/70">
+                      {project.year}
+                    </span>
+                  )}
+                </div>
               </div>
             </div>
           </div>

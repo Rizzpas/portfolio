@@ -2,41 +2,40 @@ import { Project } from "@/types";
 
 export const projects: Project[] = [
   {
-    title: "Rural Health Unit Management Information System",
+    title: "RHU Silang Management Information System",
+    year: "2026",
     description:
-      "A web-based Management Information System developed for the Rural Health Unit of Silang, Cavite. This undergraduate Capstone project features an intelligent queueing engine, role-based access control for 9 user roles, and comprehensive security with audit logging — built to handle real-world healthcare operations.",
+      "A web-based Management Information System for the Rural Health Unit of Silang, Cavite featuring a user-friendly frontend interface, intuitive navigation, and structured data dashboards for healthcare and administrative staff.",
     tech: [
+      "UI/UX Design",
       "Laravel 12",
       "PHP",
       "MySQL",
       "Blade",
       "Alpine.js",
       "Tailwind CSS",
-      "FullCalendar.js",
-      "Vite",
     ],
     link: "#",
     status: "In Development",
     highlights: [
-      "Intelligent Queueing Engine — automated triage routing that sorts patients by severity, age (isolated pediatric lanes), and practitioner workload",
-      "Advanced RBAC supporting 9 distinct user roles from Super Admin and Doctors to Triage Nurses and Lab Technicians",
-      "Comprehensive security with dual-layer rate limiting, strict session management, and a silent audit logging system",
-      "Custom Asynchronous Polling Engine for real-time dashboard updates without WebSockets",
-      "Built-in CMS with a two-tier approval flow for publishing health center announcements",
+      "Designed and developed a user-friendly frontend interface for a local health unit management system, significantly improving data accessibility for healthcare staff.",
+      "Focused on user-centric UI/UX design to enhance system navigation for both healthcare staff and administrative users.",
+      "Structured data layouts and dashboard elements to streamline internal information management and record-keeping processes.",
     ],
   },
   {
     title: "Lieron Engineering Website",
+    year: "2026",
     description:
-      "A commissioned website project for an engineering company based in New Zealand. Successfully deployed and currently live, serving as the company's primary online presence.",
-    tech: ["React", "Next.js"],
+      "A responsive marketing website designed, developed, and deployed for an Auckland-based structural steel engineering firm to strengthen their online presence and showcase core services and projects.",
+    tech: ["Next.js", "React", "UI/UX Design"],
     link: "https://www.lieron.co.nz/",
     github: "https://github.com/Rizzpas/lieron-engineering.git",
     status: "Live",
     highlights: [
-      "Commissioned project for a real client — an engineering firm in New Zealand",
-      "Fully deployed and currently serving as the company's live production website",
-      "Built with React and Next.js for fast, SEO-friendly performance",
+      "Designed, developed, and deployed a responsive marketing website for an Auckland-based structural steel engineering firm to boost their online presence.",
+      "Created clean UI/UX wireframes and visual layouts using modern design principles, ensuring a seamless client browsing experience.",
+      "Optimized site navigation and content structure to effectively showcase the client's core services and engineering projects.",
     ],
   },
 ];

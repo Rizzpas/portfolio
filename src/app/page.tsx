@@ -34,7 +34,7 @@ export default function Home() {
             <div className="flex flex-col items-center sm:items-start flex-1 pt-2">
               <div className="inline-flex items-center rounded-full border border-green-500/20 bg-green-500/10 px-3 py-1 mb-4 text-xs font-medium text-green-700 dark:text-green-400">
                 <span className="mr-1.5 flex h-2 w-2 rounded-full bg-green-500 animate-pulse"></span>
-                Open to Internship Opportunities
+                Seeking IT Support Internship
               </div>
 
               <h1 className="text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl md:text-4xl mb-2">
@@ -51,16 +51,19 @@ export default function Home() {
                   {about.location}
                 </span>
                 <span className="hidden sm:inline text-border">•</span>
-                <span className="flex items-center gap-1.5">
+                <a
+                  href={`mailto:${about.email}`}
+                  className="flex items-center gap-1.5 transition-colors hover:text-foreground"
+                >
                   <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>
                   {about.email}
-                </span>
+                </a>
               </div>
 
               {/* Action Buttons */}
               <div className="flex flex-wrap justify-center sm:justify-start gap-4 w-full">
                 <a
-                  href="mailto:jonathan.ripas@gmail.com"
+                  href={`mailto:${about.email}`}
                   className="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-xl bg-foreground px-6 py-3 text-sm font-semibold text-background transition-all hover:opacity-90 hover:-translate-y-0.5 active:scale-95 shadow-lg"
                 >
                   <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -90,6 +93,9 @@ export default function Home() {
             {about.interests.map((interest, i) => (
               <div key={i} className="flex flex-col items-center sm:items-start text-center sm:text-left gap-2">
                 <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-muted text-foreground">
+                  {interest.icon === "wrench" && (
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" /></svg>
+                  )}
                   {interest.icon === "code" && (
                     <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" /></svg>
                   )}
@@ -130,9 +136,9 @@ export default function Home() {
           <div className="rounded-2xl border border-border bg-card p-6 card-glow flex flex-col">
             <div className="flex items-center gap-3 mb-4">
               <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-zinc-500/10 text-zinc-600 dark:text-zinc-400">
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" /></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" /></svg>
               </div>
-              <h2 className="text-lg font-bold text-foreground">Tech Stack</h2>
+              <h2 className="text-lg font-bold text-foreground">Technical Skills</h2>
             </div>
             <div className="flex flex-wrap gap-2 mt-auto">
               {about.skills.map((skill) => (
@@ -176,10 +182,10 @@ export default function Home() {
         <div className="relative z-10 flex flex-col items-center">
           <h2 className="text-2xl font-bold text-foreground sm:text-3xl mb-4">Let&apos;s connect.</h2>
           <p className="text-muted-foreground max-w-md mx-auto mb-8 text-sm">
-            I&apos;m currently looking for OJT and internship opportunities. If you have an opening or just want to say hi, I&apos;d love to hear from you!
+            I&apos;m currently seeking an IT Support internship opportunity. If you have an opening or just want to connect, I&apos;d love to hear from you!
           </p>
           <a
-            href="mailto:jonathan.ripas@gmail.com"
+            href={`mailto:${about.email}`}
             className="inline-flex items-center gap-2 rounded-xl bg-foreground px-8 py-4 text-sm font-bold text-background transition-all hover:opacity-90 hover:-translate-y-1 shadow-lg active:scale-95"
           >
             Say Hello

@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { navSections, socialLinks, experience, education, projects, certifications } from "@/data/data";
 import { ThemeToggle } from "./ThemeToggle";
+import { SoundToggle } from "./SoundToggle";
 
 // SVG icons for social links
 function SocialIcon({ icon }: { icon: string }) {
@@ -68,13 +69,30 @@ export function Sidebar() {
 
     return {
       Experience: experience
-        .filter((item) => item.role.toLowerCase().includes(query) || item.company.toLowerCase().includes(query) || item.skills.some((s) => s.toLowerCase().includes(query)))
+        .filter(
+          (item) =>
+            item.role.toLowerCase().includes(query) ||
+            item.company.toLowerCase().includes(query) ||
+            (item.location?.toLowerCase().includes(query) ?? false) ||
+            item.description.toLowerCase().includes(query) ||
+            item.skills.some((s) => s.toLowerCase().includes(query))
+        )
         .map((item) => ({ title: item.role, subtitle: item.company, href: "/experience" })),
       Education: education
-        .filter((item) => item.degree.toLowerCase().includes(query) || item.institution.toLowerCase().includes(query))
+        .filter(
+          (item) =>
+            item.degree.toLowerCase().includes(query) ||
+            item.institution.toLowerCase().includes(query) ||
+            (item.location?.toLowerCase().includes(query) ?? false)
+        )
         .map((item) => ({ title: item.degree, subtitle: item.institution, href: "/education" })),
       Projects: projects
-        .filter((item) => item.title.toLowerCase().includes(query) || item.tech.some((t) => t.toLowerCase().includes(query)))
+        .filter(
+          (item) =>
+            item.title.toLowerCase().includes(query) ||
+            item.description.toLowerCase().includes(query) ||
+            item.tech.some((t) => t.toLowerCase().includes(query))
+        )
         .map((item) => ({ title: item.title, subtitle: item.tech.join(", "), href: "/projects" })),
       Certifications: certifications
         .filter((item) => item.title.toLowerCase().includes(query) || item.issuer.toLowerCase().includes(query))
@@ -105,7 +123,8 @@ export function Sidebar() {
             )}
           </svg>
         </button>
-        <div className="mt-1">
+        <div className="mt-1 flex items-center gap-2">
+          <SoundToggle />
           <ThemeToggle />
         </div>
       </div>
